@@ -43,3 +43,9 @@ Inside the block body, VS Code uses its normal JavaScript syntax highlighting.
 
 - Source code: https://github.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting
 - Issue tracker: https://github.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting/issues
+
+## npm Package
+
+This repository is also published to [npmjs.com](https://www.npmjs.com/package/typo3-fluid-asset-script-syntax-highlighting) as a source/assets distribution.
+
+> **Note:** Installing via `npm install` makes the grammar and assets available for tooling integration. It does **not** install the extension inside VS Code. To activate syntax highlighting in VS Code, install the extension from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=oliverschloebe.typo3-fluid-asset-script-syntax-highlighting).

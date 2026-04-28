@@ -23,11 +23,24 @@
   "keywords": [
     "typo3",
     "fluid",
+    "vscode",
+    "vscode-extension",
     "asset-script",
     "javascript",
     "syntax-highlighting",
     "templating"
   ],
+  "files": [
+    "syntaxes/",
+    "images/",
+    "language-configuration.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "contributes": {
     "grammars": [
       {
