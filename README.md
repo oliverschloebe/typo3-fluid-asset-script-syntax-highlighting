@@ -1,3 +1,6 @@
+[![GitHub stars](https://img.shields.io/github/stars/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting.svg?style=social&label=Star)](https://gitHub.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting/stargazers/)
+[![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=oliverschloebe.typo3-fluid-asset-script-syntax-highlighting)&nbsp;[![GitHub license](https://badgen.net/github/license/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting)](https://github.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting/blob/main/LICENSE)&nbsp;[![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor)](https://open-vsx.org/extension/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting)
+
 # TYPO3 Fluid Asset Script JS Highlighting
 
 Adds JavaScript syntax highlighting inside TYPO3 Fluid `<f:asset.script>` blocks.
