@@ -1,0 +1,31 @@
+{
+  "scopeName": "fluid-asset-script.injection",
+  "injectionSelector": "L:text.html.basic, L:text.html.derivative",
+  "patterns": [
+    {
+      "include": "#assetScriptBlock"
+    }
+  ],
+  "repository": {
+    "assetScriptBlock": {
+      "begin": "(<f:asset\\.script\\b(?:[^\"'>]|\"[^\"]*\"|'[^']*')*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "meta.tag.inline.any.html"
+        }
+      },
+      "end": "(</f:asset\\.script>)",
+      "endCaptures": {
+        "1": {
+          "name": "meta.tag.inline.any.html"
+        }
+      },
+      "contentName": "meta.embedded.block.javascript",
+      "patterns": [
+        {
+          "include": "source.js"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "typo3-fluid-asset-script-syntax-highlighting",
+  "displayName": "TYPO3 Fluid Asset Script JS Highlighting",
+  "description": "Adds JavaScript syntax highlighting inside <f:asset.script> tags in TYPO3 Fluid templates.",
+  "version": "1.0.0",
+  "publisher": "oliverschloebe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting.git"
+  },
+  "homepage": "https://github.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting#readme",
+  "bugs": {
+    "url": "https://github.com/oliverschloebe/typo3-fluid-asset-script-syntax-highlighting/issues"
+  },
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "typo3",
+    "fluid",
+    "asset-script",
+    "javascript",
+    "syntax-highlighting",
+    "templating"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "fluid-asset-script.injection",
+        "path": "./syntaxes/fluid-asset-script.injection.json",
+        "injectTo": [
+          "text.html.basic",
+          "text.html.derivative"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.block.javascript": "javascript"
+        }
+      }
+    ]
+  }
+}
